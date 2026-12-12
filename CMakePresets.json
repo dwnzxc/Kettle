@@ -1,0 +1,15 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "windows",
+      "displayName": "Windows x64 (MSVC)",
+      "generator": "Visual Studio 18 2026",
+      "architecture": "x64",
+      "binaryDir": "$env{LOCALAPPDATA}/KettleBuild/windows"
+    }
+  ],
+  "buildPresets": [
+    {"name": "release", "configurePreset": "windows", "configuration": "Release"}
+  ]
+}
