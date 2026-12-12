@@ -16,3 +16,4 @@ CMakeUserPresets.json
 *.ilk
 *.iobj
 *.ipdb
+*.7z
